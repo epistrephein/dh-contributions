@@ -1,6 +1,6 @@
 # DH Contributions
 
-Archive of the artifacts (abstracts, papers, slides, posters) produced for 
+Archive of artifacts (abstracts, papers, slides, posters) produced for 
 conferences, workshops and journals within the Digital Humanities context.
 
 ## Structure
